@@ -6,9 +6,9 @@
         "build": "vite build"
     },
     "devDependencies": {
-        "axios": "^1.6.4",
+        "axios": "^1.20.0",
         "laravel-vite-plugin": "^1.2",
-        "vite": "^6.3"
+        "vite": "^6.4"
     },
     "dependencies": {
         "card": "^2.5.4",
